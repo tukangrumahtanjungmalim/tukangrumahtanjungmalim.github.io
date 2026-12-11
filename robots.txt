@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tukangrumahtanjungmalim.github.io/sitemap.xml
