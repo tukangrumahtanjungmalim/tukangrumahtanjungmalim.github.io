@@ -190,3 +190,5 @@ footer .legal{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding
 .gal img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
 .gal figcaption{padding:12px 14px;font-size:.93rem;line-height:1.45;font-weight:600;color:var(--ink-2)}
 @media (max-width:760px){.gal{grid-template-columns:1fr}}
+
+.card.wide{grid-column:1/-1}
